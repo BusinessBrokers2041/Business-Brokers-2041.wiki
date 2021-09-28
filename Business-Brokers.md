@@ -16,7 +16,7 @@ A business agent's job is to help people and associations sell and in some cases
 
 In Australia, around 95% of a business merchant's work is addressing dealers. 
 
-# Abilities That Each Business Merchant Should Have 
+## Abilities That Each Business Merchant Should Have 
 
 A business merchant is relied upon to have a wide scope of abilities. The individual in question ought to be an astounding salesman, communicator, counselor, and arbitrator, however ought to likewise show abilities in bookkeeping, lawful aptitude, and business elements. 
 
